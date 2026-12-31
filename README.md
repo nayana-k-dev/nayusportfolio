@@ -26,6 +26,7 @@ All profile, project screenshot and certificate images are stored under `assets/
 - PlateProof: https://github.com/nayana-k-dev/plateproof
 - PlateForward: https://github.com/nayana-k-dev/PlateForward
 - PlateForward live application: https://plateforward-sdg.onrender.com
+- Portfolio live at https://nayana-k-dev.github.io/nayusportfolio/
 
 LinkedIn is omitted because a verified profile URL was not supplied.
 
